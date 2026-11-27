@@ -1,0 +1,105 @@
+
+/* DARYN SUMAHAG — PORTFOLIO DESIGN */
+
+:root {
+  --background: #090711;
+  --surface: #151020;
+  --purple: #7545E8;
+  --pink: #D85C9C;
+  --blue: #55BDF5;
+  --white: #F8F5FC;
+  --muted: #B8ADC9;
+  --gradient: linear-gradient(
+    120deg,
+    var(--purple),
+    var(--pink),
+    var(--blue)
+  );
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 20%, #7545E833, transparent 40%),
+    radial-gradient(ellipse at 85% 35%, #D85C9C26, transparent 40%),
+    radial-gradient(ellipse at 55% 85%, #55BDF526, transparent 45%),
+    var(--background);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin-inline: auto;
+}
+
+.gradient-text {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-label {
+  color: var(--pink);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.primary-button {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  background: var(--gradient);
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px #D85C9C55;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 65px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
